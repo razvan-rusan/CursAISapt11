@@ -1,0 +1,16 @@
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\bin\Debug\net8.0-windows\CursSapt11AI.exe
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\bin\Debug\net8.0-windows\CursSapt11AI.deps.json
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\bin\Debug\net8.0-windows\CursSapt11AI.runtimeconfig.json
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\bin\Debug\net8.0-windows\CursSapt11AI.dll
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\bin\Debug\net8.0-windows\CursSapt11AI.pdb
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\CursSapt11AI.csproj.GenerateResource.cache
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\CursSapt11AI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\CursSapt11AI.AssemblyInfoInputs.cache
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\CursSapt11AI.AssemblyInfo.cs
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\CursSapt11AI.csproj.CoreCompileInputs.cache
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\CursSapt11AI.dll
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\refint\CursSapt11AI.dll
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\CursSapt11AI.pdb
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\CursSapt11AI.genruntimeconfig.cache
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\ref\CursSapt11AI.dll
+C:\Users\razvan\source\repos\CursAISapt11\CursSapt11AI\CursSapt10AI\obj\Debug\net8.0-windows\CursSapt11AI.Form1.resources

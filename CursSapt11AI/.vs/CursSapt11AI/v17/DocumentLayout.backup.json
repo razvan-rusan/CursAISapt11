@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|c:\\users\\razvan\\source\\repos\\cursaisapt11\\curssapt11ai\\curssapt10ai\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|solutionrelative:curssapt10ai\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|c:\\users\\razvan\\source\\repos\\cursaisapt11\\curssapt11ai\\curssapt10ai\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|solutionrelative:curssapt10ai\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|c:\\users\\razvan\\source\\repos\\cursaisapt11\\curssapt11ai\\curssapt10ai\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|solutionrelative:curssapt10ai\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|c:\\users\\razvan\\source\\repos\\cursaisapt11\\curssapt11ai\\curssapt10ai\\input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|solutionrelative:curssapt10ai\\input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|c:\\users\\razvan\\source\\repos\\cursaisapt11\\curssapt11ai\\curssapt10ai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F01BC4C-704C-461A-8A3F-F805B50C3218}|CursSapt10AI\\CursSapt11AI.csproj|solutionrelative:curssapt10ai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Form1.cs",
+              "RelativeDocumentMoniker": "CursSapt10AI\\Form1.cs",
+              "ToolTip": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Form1.cs [Design]",
+              "RelativeToolTip": "CursSapt10AI\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:11:17.494Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CursSapt10AI\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Form1.Designer.cs",
+              "RelativeToolTip": "CursSapt10AI\\Form1.Designer.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAD4v4IAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:11:09.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Form1.cs",
+              "RelativeDocumentMoniker": "CursSapt10AI\\Form1.cs",
+              "ToolTip": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Form1.cs",
+              "RelativeToolTip": "CursSapt10AI\\Form1.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAhwJMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T09:02:13.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Input.cs",
+              "DocumentMoniker": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Input.cs",
+              "RelativeDocumentMoniker": "CursSapt10AI\\Input.cs",
+              "ToolTip": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Input.cs",
+              "RelativeToolTip": "CursSapt10AI\\Input.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAwCsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:57:25.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Program.cs",
+              "RelativeDocumentMoniker": "CursSapt10AI\\Program.cs",
+              "ToolTip": "C:\\Users\\razvan\\source\\repos\\CursAISapt11\\CursSapt11AI\\CursSapt10AI\\Program.cs",
+              "RelativeToolTip": "CursSapt10AI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:57:15.529Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
